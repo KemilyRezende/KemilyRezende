@@ -9,22 +9,6 @@
 
 ---
 
-### 🚀 Projetos em destaque
-
-**AI·vy — Assistente de cuidados com plantas**
-
-Aplicação web que utiliza Inteligência Artificial para analisar imagens de plantas, fornecer recomendações de cuidados e responder perguntas por meio de um chat.
-
-Tecnologias: Python, Flask, LangChain, Google Gemini API, Tavily Search, React, TypeScript e Tailwind CSS.
-
-**Spectra — Geração e avaliação de paletas de cores**
-
-Projeto de pesquisa desenvolvido como Trabalho de Conclusão de Curso, utilizando Instance-Based Learning (IBL), FAISS e métricas de distância perceptual para geração, recuperação e comparação de paletas de cores.
-
-Tecnologias: Python, FAISS, IBL e CIEDE2000.
-
----
-
 ### 🛠️ Tecnologias e ferramentas
 
 <div align="center">
@@ -32,6 +16,7 @@ Tecnologias: Python, FAISS, IBL e CIEDE2000.
   <br><br>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,aws,git,github,githubactions,jest,figma" />
 </div>
+
 
 **Inteligência Artificial:** LangChain, Agentes de IA, Google Gemini API, Tavily Search e Engenharia de Prompt.
 
