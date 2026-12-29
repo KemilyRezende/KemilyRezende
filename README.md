@@ -1,5 +1,5 @@
 
-# Olá, me chamo Kemily! 👋
+# Olá, me chamo Kemily!
 
 🎓 Graduanda em Engenharia da Computação pelo CEFET-MG, com conclusão prevista para junho de 2027.
 
